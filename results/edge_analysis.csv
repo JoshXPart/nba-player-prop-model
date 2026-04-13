@@ -1,0 +1,8 @@
+dimension,value,n_bets,win_rate,avg_edge
+target,PTS,13883,0.7216,0.1871
+target,REB,11632,0.7234,0.19
+target,AST,11519,0.7072,0.1666
+min_tier,low (<20),16097,0.781,0.2341
+min_tier,role (20-28),8663,0.6929,0.1559
+min_tier,starter (28-36),7979,0.65,0.127
+min_tier,star (36+),4292,0.6561,0.1379

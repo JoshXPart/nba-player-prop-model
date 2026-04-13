@@ -1,0 +1,181 @@
+NBA PROP BET CARD -- 2026-03-30
+Generated: 2026-03-30 14:04
+Min edge: 3%  |  Min prob: 53%  |  Kelly fraction: 25%  |  Min minutes: 15
+================================================================================
+
+-- PTS (75 bets) --
+PLAYER                      LINE  SIDE      MODEL_PROB    EDGE  KELLY_%      PTS_ROLL5    MIN_AVG    OPP_DRTG  LINE_SRC
+------------------------  ------  ------  ------------  ------  ---------  -----------  ---------  ----------  ----------
+Shai Gilgeous-Alexander     29.5  UNDER          0.95    0.426  5.0%              26.4       15.9       114.9  LIVE
+Brandon Williams            11.5  OVER           0.95    0.409  5.0%               1.6       29.8       111    LIVE
+Kira Lewis Jr.               9.5  OVER           0.95    0.409  5.0%               4.8       27.9       114.5  LIVE
+Josh Green                  22.5  OVER           0.902   0.397  5.0%               5         31.3       111    LIVE
+Josh Giddey                 16.5  UNDER          0.915   0.391  5.0%              15         19.5       114.9  LIVE
+Max Christie                10.5  OVER           0.915   0.383  5.0%               1.8       20.2       118.1  LIVE
+Naz Reid                    14.5  UNDER          0.894   0.37   5.0%              14.8       20.2       113.7  LIVE
+Klay Thompson               10.5  UNDER          0.894   0.37   5.0%              24.6       19.5       119.6  LIVE
+Andrew Wiggins              14.5  UNDER          0.894   0.37   5.0%              16.6       20.2       119.6  LIVE
+Jalen Green                 22.5  UNDER          0.894   0.37   5.0%              17         22.7       114.6  LIVE
+Onyeka Okongwu              12.5  UNDER          0.894   0.37   5.0%              14.6       19.2       113.7  LIVE
+Jaylen Brown                28.5  UNDER          0.844   0.32   5.0%              19.6       28.6       112.4  LIVE
+De'Aaron Fox                16.5  UNDER          0.844   0.32   5.0%              29.8       25.5       116.6  LIVE
+Deandre Ayton               14.5  UNDER          0.844   0.32   5.0%              27         22.7       112.8  LIVE
+Nickeil Alexander-Walker    17.5  UNDER          0.844   0.32   5.0%              13.6       17.7       113.7  LIVE
+Collin Sexton               16.5  UNDER          0.844   0.32   5.0%              21.6       27.2       114.5  LIVE
+Jalen Johnson               22.5  UNDER          0.844   0.32   5.0%              17.4       23.7       111.5  LIVE
+Kelly Oubre Jr.              9.5  UNDER          0.844   0.32   5.0%              19.8       24         115.4  LIVE
+Aaron Wiggins               14.5  UNDER          0.844   0.32   5.0%              12.6       17.8       114.9  LIVE
+Bam Adebayo                 22.5  UNDER          0.844   0.32   5.0%              15         19.5       118.1  LIVE
+Payton Pritchard            18.5  OVER           0.802   0.297  5.0%              18.8       43.7       118.9  LIVE
+Taylor Hendricks            11.5  OVER           0.802   0.278  5.0%               6         41.2       114.5  LIVE
+Quentin Grimes               9.5  UNDER          0.756   0.233  5.0%               5.4       15.1       118.1  LIVE
+Keldon Johnson              12.5  UNDER          0.756   0.233  5.0%              13.4       23.7       113    LIVE
+Jalen Williams              15.5  UNDER          0.756   0.233  5.0%              18.6       26.8       115    LIVE
+Jonathan Kuminga             8.5  UNDER          0.756   0.233  5.0%              16         23.2       119.6  LIVE
+Evan Mobley                 18.5  UNDER          0.756   0.233  5.0%              14.4       25.4       119.2  LIVE
+Sam Hauser                   9.5  OVER           0.741   0.231  5.0%              10.4       35.3       118.9  LIVE
+Tyus Jones                  13.5  OVER           0.714   0.219  5.0%              10.2       30.9       112.8  LIVE
+Jordan Goodwin               9.5  OVER           0.714   0.209  5.0%              15         36.5       112.3  LIVE
+Bilal Coulibaly             11.5  OVER           0.714   0.199  5.0%              10         30.4       115.7  LIVE
+Jaime Jaquez Jr.            13.5  OVER           0.741   0.199  5.0%               8.8       32.3       118.1  LIVE
+Donovan Mitchell            26.5  OVER           0.741   0.199  5.0%              17.6       37.6       117.6  LIVE
+Jeff Dowtin Jr.             13.5  OVER           0.741   0.199  5.0%               5.2       20.6       118    LIVE
+Sam Merrill                 14.5  OVER           0.714   0.19   5.0%               9.2       32         119.6  LIVE
+Derrick White               18.5  UNDER          0.711   0.188  5.0%              13.2       28.6       112.4  LIVE
+CJ McCollum                 17.5  UNDER          0.711   0.188  5.0%              30         33.7       114.8  LIVE
+Jake LaRavia                10.5  OVER           0.714   0.186  5.0%              18.6       39.7       112.3  LIVE
+GG Jackson                  17.5  OVER           0.714   0.181  5.0%              19.2       44.1       112.3  LIVE
+Isaac Okoro                  8.5  OVER           0.741   0.179  5.0%               6.8       29.1       119.2  LIVE
+Dyson Daniels               11.5  UNDER          0.694   0.17   5.0%               7.4       17.6       114.8  LIVE
+Joel Embiid                 28.5  UNDER          0.694   0.17   5.0%              26.8       32         110.8  LIVE
+P.J. Washington             13.5  OVER           0.656   0.151  5.0%              17.2       34.7       111.5  LIVE
+Donte DiVincenzo            12.5  OVER           0.656   0.151  5.0%              17.6       52.5       115.7  LIVE
+John Konchar                 4.5  OVER           0.714   0.138  5.0%               6.2       33.1       115.6  LIVE
+Devin Vassell               13.5  OVER           0.656   0.128  5.0%              21         44.7       112.4  LIVE
+Tyler Herro                 23.5  UNDER          0.631   0.107  5.0%              21.8       29.4       118.1  LIVE
+Tyrese Maxey                27.5  UNDER          0.631   0.107  5.0%              28         29.3       115.4  LIVE
+Cason Wallace                7.5  UNDER          0.631   0.107  5.0%               4.2       15.4       114.9  LIVE
+Julius Randle               21.5  UNDER          0.631   0.107  5.0%              23.4       32.1       111.5  LIVE
+Nick Richards                8.5  UNDER          0.623   0.099  5.0%               9.8       18.7       118.4  LIVE
+Harrison Barnes              7.5  OVER           0.621   0.092  4.9%              11.2       30.7       116.6  LIVE
+Thomas Bryant                8.5  OVER           0.608   0.089  4.6%              10.4       23.4       118.1  LIVE
+Naji Marshall               16.5  OVER           0.621   0.088  4.7%               6         26         110.8  LIVE
+James Harden                20.5  UNDER          0.607   0.083  4.3%              11.2       26.2       112.1  LIVE
+Jaylin Williams             15.5  UNDER          0.607   0.083  4.3%               5.8       16.1       115    LIVE
+Austin Reaves               29.5  UNDER          0.607   0.083  4.3%              14.4       28.6       111.9  LIVE
+Brice Sensabaugh            20.5  OVER           0.608   0.08   4.2%               9.8       28.9       114.5  LIVE
+Grayson Allen               15.5  OVER           0.608   0.075  4.0%              13.6       32.8       108.4  LIVE
+Tre Jones                   13.5  UNDER          0.596   0.072  3.8%              13.2       24.5       118    LIVE
+LeBron James                23.5  OVER           0.608   0.067  3.6%              28.4       37.7       111.9  LIVE
+Jaren Jackson Jr.           13.5  OVER           0.608   0.067  3.6%              20         37.1       115    LIVE
+Chet Holmgren               15.5  UNDER          0.59    0.066  3.5%              14         25         115    LIVE
+Collin Gillespie            12.5  OVER           0.559   0.044  2.3%               8.4       16.4       113.7  LIVE
+Victor Wembanyama           26.5  UNDER          0.558   0.035  1.8%              24.6       36.8       112.3  LIVE
+Jeff Green                  22.5  UNDER          0.558   0.035  1.8%               9         16.7       116.6  LIVE
+Wendell Carter Jr.          10.5  UNDER          0.558   0.035  1.8%              12.4       23.2       115    LIVE
+Daniel Gafford              11.5  UNDER          0.558   0.035  1.8%              11.6       25.7       111.5  LIVE
+Luke Kennard                11.5  UNDER          0.558   0.035  1.8%              13.4       26.9       115    LIVE
+Luguentz Dort                6.5  UNDER          0.558   0.035  1.8%              16.4       27.1       115    LIVE
+Davion Mitchell              9.5  UNDER          0.558   0.035  1.8%               8.4       21.7       116.6  LIVE
+Julian Champagnie           10.5  UNDER          0.558   0.035  1.8%              13.6       25.6       118    LIVE
+Anthony Edwards             28.5  UNDER          0.558   0.035  1.8%              26.6       35.2       113.7  LIVE
+Jabari Smith Jr.            13.5  UNDER          0.558   0.035  1.8%              13         32.9       114.6  LIVE
+Royce O'Neale                9.5  OVER           0.536   0.031  1.6%               6.8       23.3       108.4  LIVE
+
+-- REB (54 bets) --
+PLAYER                      LINE  SIDE      MODEL_PROB    EDGE  KELLY_%      REB_ROLL5    MIN_AVG    OPP_DRTG  LINE_SRC
+------------------------  ------  ------  ------------  ------  ---------  -----------  ---------  ----------  ----------
+Shai Gilgeous-Alexander      3.5  UNDER          0.944   0.42   5.0%               5.4       15.9       114.9  LIVE
+Brandon Williams             2.5  OVER           0.95    0.405  5.0%               0.2       29.8       111    LIVE
+Deandre Ayton                8.5  UNDER          0.88    0.356  5.0%              13.4       22.7       112.8  LIVE
+Naz Reid                     5.5  UNDER          0.868   0.345  5.0%               6.6       20.2       113.7  LIVE
+Jalen Green                  4.5  UNDER          0.868   0.345  5.0%               5.6       22.7       114.6  LIVE
+Bam Adebayo                  9.5  UNDER          0.868   0.345  5.0%               8         19.5       118.1  LIVE
+Josh Giddey                  7.5  UNDER          0.868   0.345  5.0%               8.8       19.5       114.9  LIVE
+James Harden                 4.5  UNDER          0.823   0.299  5.0%               7         26.2       112.1  LIVE
+Tre Jones                    3.5  UNDER          0.823   0.299  5.0%               5.8       24.5       118    LIVE
+Taylor Hendricks             5.5  OVER           0.857   0.277  5.0%               3.8       41.2       114.5  LIVE
+Kelly Oubre Jr.              3.5  UNDER          0.8     0.276  5.0%               6.6       24         115.4  LIVE
+Onyeka Okongwu               7.5  UNDER          0.8     0.276  5.0%               8.2       19.2       113.7  LIVE
+Andrew Wiggins               4.5  UNDER          0.8     0.276  5.0%               4.4       20.2       119.6  LIVE
+De'Aaron Fox                 3.5  UNDER          0.8     0.276  5.0%               5.4       25.5       116.6  LIVE
+Keldon Johnson               4.5  UNDER          0.797   0.273  5.0%               5.2       23.7       113    LIVE
+Aaron Wiggins                4.5  UNDER          0.788   0.264  5.0%               2.4       17.8       114.9  LIVE
+Jalen Johnson                9.5  UNDER          0.788   0.264  5.0%               9.8       23.7       111.5  LIVE
+Austin Reaves                4.5  UNDER          0.788   0.264  5.0%               3.2       28.6       111.9  LIVE
+Jonathan Kuminga             3.5  UNDER          0.788   0.264  5.0%               6.4       23.2       119.6  LIVE
+Derrick White                4.5  UNDER          0.782   0.258  5.0%               3.6       28.6       112.4  LIVE
+Kira Lewis Jr.               3.5  OVER           0.859   0.227  5.0%               1.4       27.9       114.5  LIVE
+Josh Green                   4.5  OVER           0.8     0.207  5.0%               3         31.3       111    LIVE
+Jaylen Brown                 6.5  UNDER          0.715   0.191  5.0%               5.8       28.6       112.4  LIVE
+Jaylin Williams              3.5  UNDER          0.715   0.191  5.0%               3         16.1       115    LIVE
+Jalen Williams               3.5  UNDER          0.715   0.191  5.0%               5.2       26.8       115    LIVE
+Nick Richards                7.5  UNDER          0.715   0.191  5.0%               6.2       18.7       118.4  LIVE
+Max Christie                 2.5  OVER           0.833   0.19   5.0%               0.6       20.2       118.1  LIVE
+Jabari Smith Jr.             4.5  OVER           0.681   0.186  5.0%               6.4       32.9       114.6  LIVE
+Dyson Daniels                6.5  UNDER          0.705   0.181  5.0%               6.2       17.6       114.8  LIVE
+Jordan Goodwin               5.5  UNDER          0.705   0.181  5.0%              11.6       36.5       112.3  LIVE
+Tyus Jones                   3.5  OVER           0.635   0.172  5.0%               3.2       30.9       112.8  LIVE
+Jaime Jaquez Jr.             4.5  OVER           0.635   0.14   5.0%               3         32.3       118.1  LIVE
+John Konchar                 4.5  OVER           0.635   0.135  5.0%               7.6       33.1       115.6  LIVE
+Bilal Coulibaly              3.5  OVER           0.635   0.115  5.0%               4         30.4       115.7  LIVE
+Julius Randle                6.5  UNDER          0.633   0.11   5.0%               9.6       32.1       111.5  LIVE
+Tyler Herro                  4.5  UNDER          0.633   0.109  5.0%               5         29.4       118.1  LIVE
+CJ McCollum                  3.5  UNDER          0.633   0.109  5.0%               4.8       33.7       114.8  LIVE
+Jeff Green                   4.5  UNDER          0.633   0.109  5.0%               2.4       16.7       116.6  LIVE
+Joel Embiid                  7.5  UNDER          0.633   0.109  5.0%               8         32         110.8  LIVE
+Rui Hachimura                3.5  UNDER          0.633   0.109  5.0%               6.8       34.3       111.9  LIVE
+Nickeil Alexander-Walker     3.5  UNDER          0.633   0.109  5.0%               2.6       17.7       113.7  LIVE
+Chet Holmgren                8.5  UNDER          0.633   0.109  5.0%               8         25         115    LIVE
+Evan Mobley                 10.5  UNDER          0.633   0.109  5.0%               7         25.4       119.2  LIVE
+Cason Wallace                3.5  UNDER          0.633   0.109  5.0%               2.4       15.4       114.9  LIVE
+Rudy Gobert                 12.5  UNDER          0.633   0.109  5.0%              14.4       32.2       113.7  LIVE
+Julian Champagnie            4.5  UNDER          0.633   0.109  5.0%               4.6       25.6       118    LIVE
+Payton Pritchard             3.5  OVER           0.681   0.104  5.0%               2.6       43.7       118.9  LIVE
+GG Jackson                   5.5  OVER           0.635   0.102  5.0%               3.2       44.1       112.3  LIVE
+Devin Vassell                3.5  OVER           0.635   0.079  4.5%               4.2       44.7       112.4  LIVE
+Donovan Mitchell             4.5  OVER           0.635   0.079  4.5%               3         37.6       117.6  LIVE
+Justin Champagnie            4.5  UNDER          0.588   0.064  3.4%               4         20.8       110.6  LIVE
+Royce O'Neale                4.5  UNDER          0.588   0.064  3.4%               5.2       23.3       108.4  LIVE
+Ayo Dosunmu                  3.5  OVER           0.566   0.033  1.8%               3.6       35.5       110.8  LIVE
+Sam Hauser                   3.5  OVER           0.635   0.032  2.0%               4.4       35.3       118.9  LIVE
+
+-- AST (35 bets) --
+PLAYER                      LINE  SIDE      MODEL_PROB    EDGE  KELLY_%      AST_ROLL5    MIN_AVG    OPP_DRTG  LINE_SRC
+------------------------  ------  ------  ------------  ------  ---------  -----------  ---------  ----------  ----------
+Brandon Williams             3.5  OVER           0.95    0.385  5.0%               0.4       29.8       111    LIVE
+Shai Gilgeous-Alexander      6.5  UNDER          0.88    0.356  5.0%               4.6       15.9       114.9  LIVE
+Josh Giddey                  9.5  UNDER          0.88    0.356  5.0%               7.4       19.5       114.9  LIVE
+James Harden                 8.5  UNDER          0.853   0.329  5.0%               9         26.2       112.1  LIVE
+Bam Adebayo                  3.5  UNDER          0.798   0.274  5.0%               3.8       19.5       118.1  LIVE
+Jaylin Williams              4.5  UNDER          0.779   0.255  5.0%               2.4       16.1       115    LIVE
+Naz Reid                     1.5  UNDER          0.779   0.255  5.0%               1.4       20.2       113.7  LIVE
+Jalen Green                  3.5  UNDER          0.779   0.255  5.0%               3.8       22.7       114.6  LIVE
+Jalen Johnson                7.5  UNDER          0.762   0.238  5.0%               4.8       23.7       111.5  LIVE
+Quentin Grimes               3.5  UNDER          0.762   0.238  5.0%               2.2       15.1       118.1  LIVE
+Derrick White                5.5  UNDER          0.761   0.237  5.0%               5.2       28.6       112.4  LIVE
+De'Aaron Fox                 6.5  UNDER          0.716   0.192  5.0%               5         25.5       116.6  LIVE
+Jeff Dowtin Jr.              4.5  OVER           0.608   0.177  5.0%               2.4       20.6       118    LIVE
+Payton Pritchard             5.5  OVER           0.722   0.177  5.0%               6.2       43.7       118.9  LIVE
+Austin Reaves                6.5  UNDER          0.687   0.163  5.0%               3.8       28.6       111.9  LIVE
+Josh Green                   3.5  OVER           0.641   0.141  5.0%               1         31.3       111    LIVE
+Jaime Jaquez Jr.             4.5  OVER           0.571   0.14   5.0%               2.6       32.3       118.1  LIVE
+Tyrese Maxey                 7.5  UNDER          0.642   0.118  5.0%               7.4       29.3       115.4  LIVE
+Jeff Green                   3.5  UNDER          0.642   0.118  5.0%               1.2       16.7       116.6  LIVE
+Donte DiVincenzo             3.5  OVER           0.608   0.118  5.0%               3.8       52.5       115.7  LIVE
+Wendell Carter Jr.           5.5  UNDER          0.642   0.118  5.0%               2.8       23.2       115    LIVE
+Victor Wembanyama            3.5  UNDER          0.642   0.118  5.0%               6.8       36.8       112.3  LIVE
+Dyson Daniels                4.5  UNDER          0.642   0.118  5.0%               3.4       17.6       114.8  LIVE
+Julius Randle                5.5  UNDER          0.642   0.118  5.0%               6.8       32.1       111.5  LIVE
+Tre Jones                    5.5  UNDER          0.642   0.118  5.0%               6.8       24.5       118    LIVE
+Jalen Williams               4.5  UNDER          0.642   0.118  5.0%               5.4       26.8       115    LIVE
+Paul George                  4.5  OVER           0.571   0.104  4.9%               3.4       39         113.7  LIVE
+Donovan Mitchell             5.5  OVER           0.608   0.094  4.8%               6.2       37.6       117.6  LIVE
+Grayson Allen                3.5  OVER           0.541   0.078  3.6%               1.8       32.8       108.4  LIVE
+Devin Booker                 6.5  UNDER          0.595   0.071  3.7%               7         35.6       108.4  LIVE
+Nickeil Alexander-Walker     3.5  UNDER          0.595   0.071  3.7%               2.8       17.7       113.7  LIVE
+Naji Marshall                3.5  OVER           0.608   0.063  3.5%               1.2       26         110.8  LIVE
+Tyus Jones                   5.5  UNDER          0.565   0.041  2.2%               8.2       30.9       112.8  LIVE
+Jaylen Brown                 5.5  UNDER          0.565   0.041  2.2%               3.8       28.6       112.4  LIVE
+CJ McCollum                  3.5  UNDER          0.559   0.035  1.8%               4.8       33.7       114.8  LIVE
+
