@@ -1,0 +1,16 @@
+# API keys and secrets
+backtest2.py
+
+# Large data files
+data/
+player_features.csv
+results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Models (too large for GitHub)
+models/

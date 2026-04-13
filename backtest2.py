@@ -55,7 +55,7 @@ for d in [MODEL_DIR, RESULT_DIR, DATA_DIR]:
 # =============================================================================
 # CONFIG
 # =============================================================================
-ODDS_API_KEY = "c215a450caab3a09b2cae6dde8d0758f"
+ODDS_API_KEY = "YOUR_API_KEY_HERE"
 TARGET_COLS     = ["PTS", "REB", "AST"]
 KELLY_FRACTION  = 0.25
 MIN_EDGE        = 0.03
